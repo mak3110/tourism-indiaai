@@ -1,0 +1,1185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="An interactive presentation highlighting the rich cultural heritage, historical monuments, and tourism of Punjab and Odisha.">
+  <title>Cultural Tapestry: Punjab & Odisha Tourism</title>
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Persistent Navigation Bar -->
+  <nav class="main-nav-bar" aria-label="Main Navigation">
+    <div class="nav-logo">
+      <span class="logo-globe" aria-hidden="true">🌐</span> IndiaTapestry
+    </div>
+    <div class="nav-links">
+      <button class="nav-tab active" data-target="presentation">Cultural Tapestry</button>
+      <button class="nav-tab" data-target="catalogue">Travel Catalogue</button>
+      <button class="nav-tab" data-target="planner">AI Trip Planner</button>
+    </div>
+  </nav>
+
+  <!-- Master Presentation Wrapper -->
+  <div class="presentation-container">
+
+    <!-- Top Progress Bar -->
+    <div class="progress-bar-container" aria-hidden="true">
+      <div class="progress-bar-fill"></div>
+    </div>
+
+    <!-- Floating Table of Contents Button -->
+    <button class="menu-btn" id="menu-btn" aria-label="Open slide directory" title="Open Slide Directory">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="3" y1="12" x2="21" y2="12"></line>
+        <line x1="3" y1="6" x2="21" y2="6"></line>
+        <line x1="3" y1="18" x2="21" y2="18"></line>
+      </svg>
+    </button>
+
+    <!-- Side Quick-Jump Dots Navigation -->
+    <nav class="quick-dots-nav" aria-label="Slide dots navigation">
+      <button class="dot-nav-item active" data-slide="0" data-title="1. Welcome & Introduction" aria-label="Go to slide 1"></button>
+      <button class="dot-nav-item" data-slide="1" data-title="2. Punjab: Overview" aria-label="Go to slide 2"></button>
+      <button class="dot-nav-item" data-slide="2" data-title="3. Punjab: Golden Temple" aria-label="Go to slide 3"></button>
+      <button class="dot-nav-item" data-slide="3" data-title="4. Punjab: Landmarks" aria-label="Go to slide 4"></button>
+      <button class="dot-nav-item" data-slide="4" data-title="5. Punjab: Culture & Feast" aria-label="Go to slide 5"></button>
+      <button class="dot-nav-item" data-slide="5" data-title="6. Odisha: Overview" aria-label="Go to slide 6"></button>
+      <button class="dot-nav-item" data-slide="6" data-title="7. Odisha: Sun Temple" aria-label="Go to slide 7"></button>
+      <button class="dot-nav-item" data-slide="7" data-title="8. Odisha: Jagannath & Rath" aria-label="Go to slide 8"></button>
+      <button class="dot-nav-item" data-slide="8" data-title="9. Odisha: Sanctuary & Arts" aria-label="Go to slide 9"></button>
+      <button class="dot-nav-item" data-slide="9" data-title="10. Travel Tapestry: Compare" aria-label="Go to slide 10"></button>
+    </nav>
+
+    <!-- Drawer Navigation (Table of Contents) -->
+    <div class="toc-drawer" id="toc-drawer" aria-label="Slide directory">
+      <button class="toc-close-btn" id="toc-close-btn" aria-label="Close slide directory">&times;</button>
+      <h2 class="toc-title">Slide Directory</h2>
+      <ul class="toc-list">
+        <li class="toc-item active" data-slide="0">
+          <span class="toc-item-num">01</span>
+          <span class="toc-item-title">Title & Cover</span>
+        </li>
+        <li class="toc-item" data-slide="1">
+          <span class="toc-item-num">02</span>
+          <span class="toc-item-title">Punjab: Overview</span>
+        </li>
+        <li class="toc-item" data-slide="2">
+          <span class="toc-item-num">03</span>
+          <span class="toc-item-title">Punjab: Golden Temple</span>
+        </li>
+        <li class="toc-item" data-slide="3">
+          <span class="toc-item-num">04</span>
+          <span class="toc-item-title">Punjab: Historic Valour</span>
+        </li>
+        <li class="toc-item" data-slide="4">
+          <span class="toc-item-num">05</span>
+          <span class="toc-item-title">Punjab: Rhythms & Feast</span>
+        </li>
+        <li class="toc-item" data-slide="5">
+          <span class="toc-item-num">06</span>
+          <span class="toc-item-title">Odisha: Overview</span>
+        </li>
+        <li class="toc-item" data-slide="6">
+          <span class="toc-item-num">07</span>
+          <span class="toc-item-title">Odisha: Sun Temple</span>
+        </li>
+        <li class="toc-item" data-slide="7">
+          <span class="toc-item-num">08</span>
+          <span class="toc-item-title">Odisha: Puri Jagannath</span>
+        </li>
+        <li class="toc-item" data-slide="8">
+          <span class="toc-item-num">09</span>
+          <span class="toc-item-title">Odisha: Wonders & Arts</span>
+        </li>
+        <li class="toc-item" data-slide="9">
+          <span class="toc-item-num">10</span>
+          <span class="toc-item-title">Travel Comparison Guide</span>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Background Decorative Glow Orbs -->
+    <div class="bg-glow-orb orb-left" aria-hidden="true"></div>
+    <div class="bg-glow-orb orb-right" aria-hidden="true"></div>
+
+
+    <!-- ==================== SLIDES SECTION ==================== -->
+
+    <!-- SLIDE 1: Cover Page -->
+    <section class="slide active slide-cover" id="slide-1" aria-label="Cover Slide">
+      <div class="cover-split-container" aria-hidden="true">
+        <div class="cover-half left-punjab">
+          <!-- Subtle wheat background patterns -->
+          <svg class="cover-half-pattern" width="100%" height="100%" fill="none" stroke="currentColor">
+            <path d="M-100,200 C100,300 150,100 400,200 S500,600 800,450" stroke-width="0.5" />
+            <path d="M-100,400 C200,600 350,300 600,500 S700,900 1000,750" stroke-width="0.5" />
+          </svg>
+        </div>
+        <div class="cover-half right-odisha">
+          <!-- Subtle wave patterns -->
+          <svg class="cover-half-pattern" width="100%" height="100%" fill="none" stroke="currentColor">
+            <path d="M100,800 C300,700 450,900 700,800 S900,400 1200,550" stroke-width="0.5" />
+            <path d="M200,600 C400,400 550,600 800,500 S1000,200 1300,350" stroke-width="0.5" />
+          </svg>
+        </div>
+      </div>
+      
+      <div class="cover-center-content">
+        <div class="cover-tagline animate-item del-1">Cultural Tapestry of India</div>
+        <h1 class="cover-title animate-item del-2">
+          PUNJAB & ODISHA
+          <span>A Journey Through Heritage, Monuments & Vibrant Traditions</span>
+        </h1>
+        <p class="slide-subtitle animate-item del-3" style="margin-bottom: 2rem;">
+          Explore the soaring beats of the Northern lands and the artistic soul of the Eastern coastlines in this detailed visual journey.
+        </p>
+        <button class="cover-btn animate-item del-4" id="start-btn" aria-label="Begin Presentation">Begin Journey</button>
+      </div>
+    </section>
+
+
+    <!-- SLIDE 2: Punjab Overview -->
+    <section class="slide" id="slide-2" aria-label="Punjab: Overview">
+      <div class="slide-header">
+        <span class="state-badge punjab">Punjab</span>
+        <h2 class="slide-title punjab-text">Land of the Five Rivers</h2>
+        <p class="slide-subtitle">Vibrant fields, historic resilience, and warm hospitality at the crossroads of India.</p>
+      </div>
+
+      <div class="content-grid-2">
+        <div class="card-glass punjab-accent animate-item del-1">
+          <ul class="crisp-list punjab">
+            <li class="crisp-item">
+              <span class="bullet-icon" aria-hidden="true">1</span>
+              <p class="crisp-text">
+                <strong>Vibrant Agricultural Heart</strong>
+                <span>Known as "India's Granary," Punjab leads in wheat and rice cultivation, offering endless golden fields.</span>
+              </p>
+            </li>
+            <li class="crisp-item">
+              <span class="bullet-icon" aria-hidden="true">2</span>
+              <p class="crisp-text">
+                <strong>Historical Crossroads</strong>
+                <span>Home to ancient Indus Valley heritage, epic battles, and historic paths that shaped Indian civilization.</span>
+              </p>
+            </li>
+            <li class="crisp-item">
+              <span class="bullet-icon" aria-hidden="true">3</span>
+              <p class="crisp-text">
+                <strong>The Spirit of "Sewa"</strong>
+                <span>Selfless service and community kitchens form the core of Punjabi culture and spiritual lifestyle.</span>
+              </p>
+            </li>
+          </ul>
+        </div>
+
+        <div class="metrics-row animate-item del-3">
+          <div class="card-glass metric-card">
+            <div class="metric-num punjab-text-color">05</div>
+            <div>
+              <div class="metric-lbl">Key Rivers</div>
+              <div class="metric-desc">Sutlej, Beas, Ravi, Chenab & Jhelum</div>
+            </div>
+          </div>
+          <div class="card-glass metric-card">
+            <div class="metric-num punjab-text-color">03</div>
+            <div>
+              <div class="metric-lbl">Main Festivals</div>
+              <div class="metric-desc">Baisakhi, Lohri & Gurpurab</div>
+            </div>
+          </div>
+          <div class="card-glass metric-card">
+            <div class="metric-num punjab-text-color">#1</div>
+            <div>
+              <div class="metric-lbl">Global Cuisine</div>
+              <div class="metric-desc">Renowned worldwide for robust flavors</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- SLIDE 3: The Golden Temple -->
+    <section class="slide" id="slide-3" aria-label="Punjab: Golden Temple">
+      <div class="slide-header">
+        <span class="state-badge punjab">Punjab Landmarks</span>
+        <h2 class="slide-title punjab-text">Sri Harmandir Sahib</h2>
+        <p class="slide-subtitle">The Golden Temple — the spiritual heart of Sikhism, radiating equality and infinite peace.</p>
+      </div>
+
+      <div class="content-grid-2">
+        <div class="card-glass punjab-accent animate-item del-1" style="display: flex; flex-direction: column; gap: 1.5rem;">
+          <ul class="crisp-list punjab">
+            <li class="crisp-item">
+              <span class="bullet-icon" aria-hidden="true">G</span>
+              <p class="crisp-text">
+                <strong>Gold Foil Architecture</strong>
+                <span>The upper floors are overlaid with 750kg of pure gold leaf, reflecting gloriously on the sacred Amrit Sarovar lake.</span>
+              </p>
+            </li>
+            <li class="crisp-item">
+              <span class="bullet-icon" aria-hidden="true">L</span>
+              <p class="crisp-text">
+                <strong>The World's Largest Langar</strong>
+                <span>A mega community kitchen feeds over 100,000 visitors daily for free, regardless of religion, caste, or background.</span>
+              </p>
+            </li>
+            <li class="crisp-item">
+              <span class="bullet-icon" aria-hidden="true">E</span>
+              <p class="crisp-text">
+                <strong>Equality in Design</strong>
+                <span>Built with four open entrances, welcoming humanity from all four corners of the universe.</span>
+              </p>
+            </li>
+          </ul>
+
+          <div class="visitor-info-box punjab-border">
+            <div class="visitor-info-title">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line>
+              </svg>
+              Visitor Guidelines
+            </div>
+            <div class="visitor-info-grid">
+              <div class="info-item">
+                <div class="info-label">Timings</div>
+                <div class="info-val">Open 24 Hours</div>
+              </div>
+              <div class="info-item">
+                <div class="info-label">Best Season</div>
+                <div class="info-val">October to March</div>
+              </div>
+              <div class="info-item">
+                <div class="info-label">Dress Code</div>
+                <div class="info-val">Cover head & bare feet</div>
+              </div>
+              <div class="info-item">
+                <div class="info-label">Entry</div>
+                <div class="info-val">Free & Inclusive</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Graphic SVG Art for Golden Temple -->
+        <div class="visual-frame animate-item del-3">
+          <div class="svg-art-container">
+            <svg class="svg-art-element float-svg" viewBox="0 0 400 400" fill="none">
+              <!-- Dark Night Sky -->
+              <rect width="400" height="280" fill="#0b0f19" rx="10" />
+              <!-- Water Body (Sarovar) -->
+              <rect y="280" width="400" height="120" fill="#13243d" rx="10" />
+              <path d="M0 280 H400 V290 C300 295 100 275 0 290 Z" fill="#0d9488" opacity="0.2" />
+              <!-- Stars -->
+              <circle cx="50" cy="60" r="1" fill="#fff" opacity="0.8"/>
+              <circle cx="120" cy="40" r="1.5" fill="#fff" opacity="0.5"/>
+              <circle cx="320" cy="80" r="1" fill="#fff" opacity="0.9"/>
+              <circle cx="270" cy="30" r="2" fill="#fff" opacity="0.6"/>
+              <!-- Glowing Full Moon -->
+              <circle cx="300" cy="90" r="25" fill="#fef08a" opacity="0.15" />
+              <circle cx="300" cy="90" r="15" fill="#fef08a" />
+              
+              <!-- Water Reflections (Abstract Lines) -->
+              <line x1="80" y1="310" x2="320" y2="310" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" opacity="0.3" />
+              <line x1="120" y1="330" x2="280" y2="330" stroke="#f59e0b" stroke-width="1.5" stroke-linecap="round" opacity="0.2" />
+              <line x1="160" y1="355" x2="240" y2="355" stroke="#f59e0b" stroke-width="1" stroke-linecap="round" opacity="0.15" />
+              
+              <!-- Golden Temple Silhouette Structure -->
+              <!-- Foundation Platform -->
+              <rect x="90" y="240" width="220" height="40" fill="#e2e8f0" />
+              <rect x="80" y="270" width="240" height="10" fill="#cbd5e1" />
+              <!-- Main Ground Floor -->
+              <rect x="110" y="170" width="180" height="70" fill="#fef08a" stroke="#d97706" stroke-width="2" />
+              <!-- Windows/Arches -->
+              <path d="M130 210 V240 H150 V210 C150 200 130 200 130 210 Z" fill="#78350f" />
+              <path d="M190 200 V240 H210 V200 C210 190 190 190 190 200 Z" fill="#78350f" />
+              <path d="M250 210 V240 H270 V210 C270 200 250 200 250 210 Z" fill="#78350f" />
+              
+              <!-- First Floor -->
+              <rect x="120" y="130" width="160" height="40" fill="#fef08a" stroke="#d97706" stroke-width="2" />
+              <rect x="115" y="165" width="170" height="6" fill="#f59e0b" />
+              <!-- Small domes on first floor -->
+              <path d="M130 130 C130 115 145 115 145 130 Z" fill="#f59e0b" />
+              <path d="M255 130 C255 115 270 115 270 130 Z" fill="#f59e0b" />
+              
+              <!-- Central Dome -->
+              <path d="M170 130 C170 85 230 85 230 130 Z" fill="#fbbf24" stroke="#d97706" stroke-width="3" />
+              <!-- Kalash/Spire -->
+              <line x1="200" y1="85" x2="200" y2="60" stroke="#fbbf24" stroke-width="4" stroke-linecap="round" />
+              <circle cx="200" cy="55" r="4" fill="#fbbf24" />
+              
+              <!-- Side Chhatris -->
+              <path d="M150 130 C150 120 165 120 165 130 Z" fill="#f59e0b" />
+              <path d="M235 130 C235 120 250 120 250 130 Z" fill="#f59e0b" />
+              
+              <!-- Floating Lantern Glow effect -->
+              <circle cx="200" cy="110" r="50" fill="#fef08a" opacity="0.1" />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- SLIDE 4: Punjab Historic Landmarks -->
+    <section class="slide" id="slide-4" aria-label="Punjab: Historic Valour">
+      <div class="slide-header">
+        <span class="state-badge punjab">Punjab Landmarks</span>
+        <h2 class="slide-title punjab-text">Echoes of Valour & Patriotism</h2>
+        <p class="slide-subtitle">Experience the solemn remembrance of sacrifice and the high-stepping fervor of border guards.</p>
+      </div>
+
+      <div class="content-grid-2">
+        <!-- Interactive Widget: Tab Toggle -->
+        <div class="interactive-toggle-container punjab-tab-style" data-widget="tab-toggle">
+          <div class="tab-selector" role="tablist">
+            <div class="tab-indicator"></div>
+            <button class="tab-btn active" role="tab" aria-selected="true" aria-controls="pane-jallianwala">Jallianwala Bagh</button>
+            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="pane-wagah">Wagah Border</button>
+          </div>
+
+          <!-- Tab Content Panes -->
+          <div class="tab-pane active" id="pane-jallianwala" role="tabpanel">
+            <div class="card-glass punjab-accent">
+              <ul class="crisp-list punjab">
+                <li class="crisp-item">
+                  <span class="bullet-icon" aria-hidden="true">&#10003;</span>
+                  <p class="crisp-text">
+                    <strong>Historic Tragedy Memorial</strong>
+                    <span>A peaceful park dedicated to the thousands of unarmed civilians who lost their lives in the tragic massacre of April 13, 1919.</span>
+                  </p>
+                </li>
+                <li class="crisp-item">
+                  <span class="bullet-icon" aria-hidden="true">&#10003;</span>
+                  <p class="crisp-text">
+                    <strong>Silent Witnesses of History</strong>
+                    <span>The original bullet-marked brick walls, the Martyr's Well, and the Flame of Liberty are preserved in the park.</span>
+                  </p>
+                </li>
+              </ul>
+              
+              <div class="visitor-info-box punjab-border" style="margin-top: 1.5rem;">
+                <div class="visitor-info-grid">
+                  <div class="info-item">
+                    <div class="info-label">Timings</div>
+                    <div class="info-val">6:30 AM - 7:30 PM</div>
+                  </div>
+                  <div class="info-item">
+                    <div class="info-label">Location</div>
+                    <div class="info-val">Walking distance from Golden Temple</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-pane" id="pane-wagah" role="tabpanel">
+            <div class="card-glass punjab-accent">
+              <ul class="crisp-list punjab">
+                <li class="crisp-item">
+                  <span class="bullet-icon" aria-hidden="true">&#9733;</span>
+                  <p class="crisp-text">
+                    <strong>Beating Retreat Ceremony</strong>
+                    <span>An energetic daily military ceremony conducted by Border Security Force (BSF) and Pakistan Rangers since 1959.</span>
+                  </p>
+                </li>
+                <li class="crisp-item">
+                  <span class="bullet-icon" aria-hidden="true">&#9733;</span>
+                  <p class="crisp-text">
+                    <strong>Patriotic Grandeur</strong>
+                    <span>High-stepping marches, roaring crowd chants, and the synchronized lowering of the national flags before sunset.</span>
+                  </p>
+                </li>
+              </ul>
+
+              <div class="visitor-info-box punjab-border" style="margin-top: 1.5rem;">
+                <div class="visitor-info-grid">
+                  <div class="info-item">
+                    <div class="info-label">Ceremony Timings</div>
+                    <div class="info-val">4:15 PM (Winter) / 5:15 PM (Summer)</div>
+                  </div>
+                  <div class="info-item">
+                    <div class="info-label">Entry details</div>
+                    <div class="info-val">Free (Arrive 2 hours early)</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Graphic SVG Art for Valour / Flag theme -->
+        <div class="visual-frame animate-item del-3">
+          <div class="svg-art-container">
+            <svg class="svg-art-element float-svg-delayed" viewBox="0 0 400 400" fill="none">
+              <rect width="400" height="400" fill="#0d0e12" rx="10" />
+              <!-- Circular Sun Glow -->
+              <circle cx="200" cy="200" r="120" fill="url(#sun-grad)" opacity="0.15" />
+              <!-- Saffron Flame Core -->
+              <path d="M200 90 C220 150 250 200 250 250 C250 300 150 300 150 250 C150 200 180 150 200 90 Z" fill="url(#flame-grad)" />
+              <path d="M200 140 C210 180 230 210 230 250 C230 280 170 280 170 250 C170 210 190 180 200 140 Z" fill="#eab308" />
+              
+              <!-- Soldier Helmet Silhouette -->
+              <path d="M170 300 H230 C225 270 175 270 170 300 Z" fill="#4b5563" />
+              <line x1="200" y1="300" x2="200" y2="340" stroke="#4b5563" stroke-width="6" />
+              
+              <!-- Pedestal -->
+              <rect x="120" y="340" width="160" height="20" fill="#374151" rx="4"/>
+              
+              <!-- Text Label -->
+              <text x="200" y="380" fill="#94a3b8" font-size="14" font-weight="700" text-anchor="middle" letter-spacing="3">AMAR JAWAN</text>
+
+              <!-- Gradients Definition -->
+              <defs>
+                <radialGradient id="sun-grad" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#f97316"/>
+                  <stop offset="100%" stop-color="#0d0e12" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient id="flame-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#f97316"/>
+                  <stop offset="100%" stop-color="#dc2626"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- SLIDE 5: Punjab Celebrations & Feast -->
+    <section class="slide" id="slide-5" aria-label="Punjab: Culture & Feast">
+      <div class="slide-header">
+        <span class="state-badge punjab">Punjab Lifestyle</span>
+        <h2 class="slide-title punjab-text">Rhythms & Feasts</h2>
+        <p class="slide-subtitle">Vigorous beats of celebration paired with butter-rich, globally loved culinary masterpieces.</p>
+      </div>
+
+      <div class="content-grid-equal">
+        <div class="card-glass punjab-accent animate-item grid-del-1" style="height: 100%;">
+          <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.25rem;">
+            <!-- Icon/Visual -->
+            <span style="font-size: 2rem;">🥁</span>
+            <h3 style="font-family: var(--font-title); font-size: 1.5rem; color: #fff;">Dances of Joy</h3>
+          </div>
+          <ul class="crisp-list punjab">
+            <li class="crisp-item">
+              <span class="bullet-icon" aria-hidden="true">&raquo;</span>
+              <p class="crisp-text">
+                <strong>Bhangra Fervor</strong>
+                <span>High-energy, fast-paced harvest celebration dance featuring acrobatic kicks and jumps.</span>
+              </p>
+            </li>
+            <li class="crisp-item">
+              <span class="bullet-icon" aria-hidden="true">&raquo;</span>
+              <p class="crisp-text">
+                <strong>Gidha Grace</strong>
+                <span>Rhythmic clapping and singing (bolis) by women, enacting colorful slice-of-life folklore.</span>
+              </p>
+            </li>
+            <li class="crisp-item">
+              <span class="bullet-icon" aria-hidden="true">&raquo;</span>
+              <p class="crisp-text">
+                <strong>Thumping Dhol</strong>
+                <span>The double-headed drum that forms the heartbeat of Punjabi folklore and celebrations.</span>
+              </p>
+            </li>
+          </ul>
+        </div>
+
+        <div class="card-glass punjab-accent animate-item grid-del-2" style="height: 100%;">
+          <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.25rem;">
+            <!-- Icon/Visual -->
+            <span style="font-size: 2rem;">🍲</span>
+            <h3 style="font-family: var(--font-title); font-size: 1.5rem; color: #fff;">Robust Culinary Culture</h3>
+          </div>
+          <ul class="crisp-list punjab">
+            <li class="crisp-item">
+              <span class="bullet-icon" aria-hidden="true">C</span>
+              <p class="crisp-text">
+                <strong>Sarson ka Saag & Makki di Roti</strong>
+                <span>The timeless winter combination of slow-cooked mustard greens and crisp corn flatbread.</span>
+              </p>
+            </li>
+            <li class="crisp-item">
+              <span class="bullet-icon" aria-hidden="true">C</span>
+              <p class="crisp-text">
+                <strong>Butter Chicken Legend</strong>
+                <span>Rich tomato-cream gravy with tandoori grilled chicken, a dish that conquered global gastronomy.</span>
+              </p>
+            </li>
+            <li class="crisp-item">
+              <span class="bullet-icon" aria-hidden="true">C</span>
+              <p class="crisp-text">
+                <strong>The Mighty Lassi</strong>
+                <span>Traditional, thick yogurt drink served in large brass cups, topped with a generous layer of fresh cream.</span>
+              </p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- SLIDE 6: Odisha Overview -->
+    <section class="slide" id="slide-6" aria-label="Odisha: Overview">
+      <div class="slide-header">
+        <span class="state-badge odisha">Odisha</span>
+        <h2 class="slide-title odisha-text">The Soul of India</h2>
+        <p class="slide-subtitle">A tranquil paradise of ancient stone architecture, pristine coasts, and living tribal arts.</p>
+      </div>
+
+      <div class="content-grid-2">
+        <div class="card-glass odisha-accent animate-item del-1">
+          <ul class="crisp-list odisha">
+            <li class="crisp-item">
+              <span class="bullet-icon" aria-hidden="true">1</span>
+              <p class="crisp-text">
+                <strong>Seat of Kalinga Heritage</strong>
+                <span>Home to spectacular stone carvings, colossal temples, and historical maritime trade relationships.</span>
+              </p>
+            </li>
+            <li class="crisp-item">
+              <span class="bullet-icon" aria-hidden="true">2</span>
+              <p class="crisp-text">
+                <strong>Vast Tribal Mosaic</strong>
+                <span>Over 62 unique indigenous tribes live in harmonious co-existence with nature, preserving ancient customs.</span>
+              </p>
+            </li>
+            <li class="crisp-item">
+              <span class="bullet-icon" aria-hidden="true">3</span>
+              <p class="crisp-text">
+                <strong>Unmatched Arts & Crafts</strong>
+                <span>From delicate silver filigree (Tarakasi) to traditional cloth-based scroll paintings (Pattachitra).</span>
+              </p>
+            </li>
+          </ul>
+        </div>
+
+        <div class="metrics-row animate-item del-3">
+          <div class="card-glass metric-card">
+            <div class="metric-num odisha-text-color">1000+</div>
+            <div>
+              <div class="metric-lbl">Temples in History</div>
+              <div class="metric-desc">Clustered in the capital, Bhubaneswar</div>
+            </div>
+          </div>
+          <div class="card-glass metric-card">
+            <div class="metric-num odisha-text-color">480km</div>
+            <div>
+              <div class="metric-lbl">Pristine Coastline</div>
+              <div class="metric-desc">Lined with peaceful, golden sandy beaches</div>
+            </div>
+          </div>
+          <div class="card-glass metric-card">
+            <div class="metric-num odisha-text-color">2000y</div>
+            <div>
+              <div class="metric-lbl">Dance Lineage</div>
+              <div class="metric-desc">Odissi is one of the oldest classical forms</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- SLIDE 7: The Sun Temple of Konark -->
+    <section class="slide" id="slide-7" aria-label="Odisha: Sun Temple">
+      <div class="slide-header">
+        <span class="state-badge odisha">Odisha Landmarks</span>
+        <h2 class="slide-title odisha-text">The Chariot of the Sun</h2>
+        <p class="slide-subtitle">Konark Sun Temple — a 13th-century architectural marvel, sculpted entirely as a giant solar chariot.</p>
+      </div>
+
+      <div class="content-grid-2">
+        <div class="card-glass odisha-accent animate-item del-1" style="display: flex; flex-direction: column; gap: 1.5rem;">
+          <ul class="crisp-list odisha">
+            <li class="crisp-item">
+              <span class="bullet-icon" aria-hidden="true">W</span>
+              <p class="crisp-text">
+                <strong>24 Sundial Wheels</strong>
+                <span>The chariot wheels act as precise sundials, telling time down to minutes based on shadow placements.</span>
+              </p>
+            </li>
+            <li class="crisp-item">
+              <span class="bullet-icon" aria-hidden="true">H</span>
+              <p class="crisp-text">
+                <strong>Seven Galloping Horses</strong>
+                <span>Seven stone horses pull the chariot, representing the seven days of the week running across time.</span>
+              </p>
+            </li>
+            <li class="crisp-item">
+              <span class="bullet-icon" aria-hidden="true">U</span>
+              <p class="crisp-text">
+                <strong>UNESCO World Heritage Site</strong>
+                <span>Inscribed in 1984 for its exceptional depiction of Kalinga stone architecture and spiritual concepts.</span>
+              </p>
+            </li>
+          </ul>
+
+          <div class="visitor-info-box odisha-border">
+            <div class="visitor-info-title">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line>
+              </svg>
+              Visitor Guidelines
+            </div>
+            <div class="visitor-info-grid">
+              <div class="info-item">
+                <div class="info-label">Timings</div>
+                <div class="info-val">6:00 AM - 8:00 PM</div>
+              </div>
+              <div class="info-item">
+                <div class="info-label">Best Season</div>
+                <div class="info-val">November to February</div>
+              </div>
+              <div class="info-item">
+                <div class="info-label">Location</div>
+                <div class="info-val">Konark (35km from Puri)</div>
+              </div>
+              <div class="info-item">
+                <div class="info-label">Entry Fee</div>
+                <div class="info-val">INR 40 (Ind) / INR 600 (For)</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Graphic SVG Art for Konark Sundial Wheel -->
+        <div class="visual-frame animate-item del-3">
+          <div class="svg-art-container">
+            <svg class="svg-art-element float-svg" viewBox="0 0 400 400" fill="none">
+              <rect width="400" height="400" fill="#0c121f" rx="10" />
+              <!-- Concentric Rings (Wheel) -->
+              <circle cx="200" cy="200" r="150" stroke="#f43f5e" stroke-width="4" opacity="0.3" />
+              <circle cx="200" cy="200" r="140" stroke="#0d9488" stroke-width="8" />
+              <circle cx="200" cy="200" r="125" stroke="#f43f5e" stroke-width="3" opacity="0.4" />
+              <circle cx="200" cy="200" r="60" stroke="#0d9488" stroke-width="6" />
+              
+              <!-- Giant Outer Wheel Rim details -->
+              <circle cx="200" cy="200" r="144" stroke="#e11d48" stroke-width="2" stroke-dasharray="10 15" />
+              
+              <!-- Hub (Center of Wheel) -->
+              <circle cx="200" cy="200" r="30" fill="#0f172a" stroke="#f43f5e" stroke-width="4" />
+              <circle cx="200" cy="200" r="10" fill="#f43f5e" />
+              
+              <!-- 8 Major Spokes -->
+              <!-- Vertical -->
+              line x1="200" y1="60" x2="200" y2="140" ... but we will use path for thick tapered spokes
+              <path d="M195 60 L205 60 L202 140 L198 140 Z" fill="#0d9488" />
+              <path d="M195 260 L205 260 L202 340 L198 340 Z" fill="#0d9488" />
+              <!-- Horizontal -->
+              <path d="M60 195 L60 205 L140 202 L140 198 Z" fill="#0d9488" />
+              <path d="M260 195 L260 205 L340 202 L340 198 Z" fill="#0d9488" />
+              <!-- Diagonal 45 deg -->
+              <path d="M101 101 L108 108 L157 157 L150 150 Z" fill="#0d9488" />
+              <path d="M299 299 L292 292 L243 243 L250 250 Z" fill="#0d9488" />
+              <!-- Diagonal 135 deg -->
+              <path d="M299 101 L292 108 L243 157 L250 150 Z" fill="#0d9488" />
+              <path d="M101 299 L108 292 L157 243 L150 250 Z" fill="#0d9488" />
+
+              <!-- Spoke Knobs (Sundial markings) -->
+              <circle cx="200" cy="60" r="8" fill="#f43f5e" />
+              <circle cx="200" cy="340" r="8" fill="#f43f5e" />
+              <circle cx="60" cy="200" r="8" fill="#f43f5e" />
+              <circle cx="340" cy="200" r="8" fill="#f43f5e" />
+              <circle cx="101" cy="101" r="8" fill="#f43f5e" />
+              <circle cx="299" cy="299" r="8" fill="#f43f5e" />
+              <circle cx="299" cy="101" r="8" fill="#f43f5e" />
+              <circle cx="101" cy="299" r="8" fill="#f43f5e" />
+
+              <!-- Inner carvings details (dots) -->
+              <circle cx="200" cy="200" r="95" stroke="#f43f5e" stroke-width="2" stroke-dasharray="4 8" opacity="0.6" />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- SLIDE 8: Jagannath Temple & Rath Yatra -->
+    <section class="slide" id="slide-8" aria-label="Odisha: Puri Jagannath">
+      <div class="slide-header">
+        <span class="state-badge odisha">Odisha Landmarks</span>
+        <h2 class="slide-title odisha-text">The Sacred Hub of Puri</h2>
+        <p class="slide-subtitle">Jagannath Temple — one of the four holy Char Dham sites, home to ancient mysteries and the Rath Yatra.</p>
+      </div>
+
+      <div class="content-grid-2">
+        <div class="card-glass odisha-accent animate-item del-1">
+          <h3 style="font-family: var(--font-title); font-size: 1.3rem; color: #fff; margin-bottom: 1rem;">Temple Marvels & Mysteries</h3>
+          <ul class="crisp-list odisha">
+            <li class="crisp-item">
+              <span class="bullet-icon" aria-hidden="true">?</span>
+              <p class="crisp-text">
+                <strong>The Shadowless Dome</strong>
+                <span>The main dome rises 214 feet high, engineered in a way that it casts no visible shadow on the ground at any time of day.</span>
+              </p>
+            </li>
+            <li class="crisp-item">
+              <span class="bullet-icon" aria-hidden="true">?</span>
+              <p class="crisp-text">
+                <strong>Wind-Defying Flag</strong>
+                <span>The flag atop the temple dome is manually replaced daily and always waves opposite to the wind's natural direction.</span>
+              </p>
+            </li>
+            <li class="crisp-item">
+              <span class="bullet-icon" aria-hidden="true">?</span>
+              <p class="crisp-text">
+                <strong>Earthen Pot Kitchen</strong>
+                <span>Over 25,000 pilgrims are fed daily from food cooked in stacked clay pots on wood fires. The top pot always cooks first!</span>
+              </p>
+            </li>
+          </ul>
+        </div>
+
+        <div class="card-glass odisha-accent animate-item del-3" style="display: flex; flex-direction: column; justify-content: space-between;">
+          <div>
+            <h3 style="font-family: var(--font-title); font-size: 1.3rem; color: #fff; margin-bottom: 1rem;">Rath Yatra (Chariot Festival)</h3>
+            <ul class="crisp-list odisha">
+              <li class="crisp-item">
+                <span class="bullet-icon" aria-hidden="true">&#9733;</span>
+                <p class="crisp-text">
+                  <strong>The Annual Journey</strong>
+                  <span>Occurs in mid-summer when the deities travel in three massive newly constructed wooden chariots.</span>
+                </p>
+              </li>
+              <li class="crisp-item">
+                <span class="bullet-icon" aria-hidden="true">&#9733;</span>
+                <p class="crisp-text">
+                  <strong>Massive Scale</strong>
+                  <span>Millions of global devotees pull the chariots by ropes in an atmosphere of intense devotion and sound.</span>
+                </p>
+              </li>
+            </ul>
+          </div>
+          
+          <div class="visitor-info-box odisha-border" style="margin-top: 1rem;">
+            <div class="visitor-info-grid">
+              <div class="info-item">
+                <div class="info-label">Rath Festival</div>
+                <div class="info-val">Mid-June to July</div>
+              </div>
+              <div class="info-item">
+                <div class="info-label">Dress Code</div>
+                <div class="info-val">Traditional, conservative</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- SLIDE 9: Odisha Wonders & Arts -->
+    <section class="slide" id="slide-9" aria-label="Odisha: Wonders & Arts">
+      <div class="slide-header">
+        <span class="state-badge odisha">Odisha Sanctuary & Arts</span>
+        <h2 class="slide-title odisha-text">Wild Sanctuary & Classical Grace</h2>
+        <p class="slide-subtitle">Discover the serene waterways of Chilika and the sculpture-like postures of Odissi classical dance.</p>
+      </div>
+
+      <div class="content-grid-2">
+        <!-- Interactive Widget: Tab Toggle -->
+        <div class="interactive-toggle-container odisha-tab-style" data-widget="tab-toggle">
+          <div class="tab-selector" role="tablist">
+            <div class="tab-indicator"></div>
+            <button class="tab-btn active" role="tab" aria-selected="true" aria-controls="pane-chilika">Chilika Lake</button>
+            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="pane-odissi">Odissi & Paintings</button>
+          </div>
+
+          <!-- Tab Content Panes -->
+          <div class="tab-pane active" id="pane-chilika" role="tabpanel">
+            <div class="card-glass odisha-accent">
+              <ul class="crisp-list odisha">
+                <li class="crisp-item">
+                  <span class="bullet-icon" aria-hidden="true">&#10003;</span>
+                  <p class="crisp-text">
+                    <strong>Asia's Largest Lagoon</strong>
+                    <span>A massive brackish water lagoon spreading over 1,100 sq km, hosting unique marine and avian habitats.</span>
+                  </p>
+                </li>
+                <li class="crisp-item">
+                  <span class="bullet-icon" aria-hidden="true">&#10003;</span>
+                  <p class="crisp-text">
+                    <strong>Irrawaddy Dolphins & Birds</strong>
+                    <span>Famous for playful endangered dolphins and serving as winter refuge for 1,000,000+ migratory birds.</span>
+                  </p>
+                </li>
+              </ul>
+              
+              <div class="visitor-info-box odisha-border" style="margin-top: 1.5rem;">
+                <div class="visitor-info-grid">
+                  <div class="info-item">
+                    <div class="info-label">Best Time</div>
+                    <div class="info-val">November to February</div>
+                  </div>
+                  <div class="info-item">
+                    <div class="info-label">Main Attraction</div>
+                    <div class="info-val">Dolphin spotting boats</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-pane" id="pane-odissi" role="tabpanel">
+            <div class="card-glass odisha-accent">
+              <ul class="crisp-list odisha">
+                <li class="crisp-item">
+                  <span class="bullet-icon" aria-hidden="true">&#9733;</span>
+                  <p class="crisp-text">
+                    <strong>Odissi Classical Dance</strong>
+                    <span>Characterized by Tribhanga (three-part independent body bend) and postures resembling ancient temple sculptures.</span>
+                  </p>
+                </li>
+                <li class="crisp-item">
+                  <span class="bullet-icon" aria-hidden="true">&#9733;</span>
+                  <p class="crisp-text">
+                    <strong>Pattachitra Art</strong>
+                    <span>Highly detailed cloth-based scroll paintings dating back to the 5th century, illustrating mythological stories.</span>
+                  </p>
+                </li>
+              </ul>
+
+              <div class="visitor-info-box odisha-border" style="margin-top: 1.5rem;">
+                <div class="visitor-info-grid">
+                  <div class="info-item">
+                    <div class="info-label">Heritage Village</div>
+                    <div class="info-val">Raghurajpur (Pattachitra Hub)</div>
+                  </div>
+                  <div class="info-item">
+                    <div class="info-label">Annual Festival</div>
+                    <div class="info-val">Konark Dance Festival (Dec 1-5)</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Graphic SVG Art for Dolphin / Dance theme -->
+        <div class="visual-frame animate-item del-3">
+          <div class="svg-art-container">
+            <svg class="svg-art-element float-svg-delayed" viewBox="0 0 400 400" fill="none">
+              <rect width="400" height="400" fill="#0d1821" rx="10" />
+              <!-- Wave Grids -->
+              <path d="M 0,320 Q 100,280 200,320 T 400,320" stroke="#0d9488" stroke-width="2" opacity="0.3" />
+              <path d="M 0,350 Q 80,310 180,350 T 400,350" stroke="#0d9488" stroke-width="3" opacity="0.4" />
+              
+              <!-- Dolphin silhouette jumping -->
+              <path d="M 80,260 
+                       C 120,180 200,140 260,160 
+                       C 290,170 320,200 340,240 
+                       C 320,230 290,210 260,210 
+                       C 210,210 150,230 80,260 Z" fill="url(#dolphin-grad)" />
+                       
+              <!-- Dolphin Fins -->
+              <path d="M 220,175 C 235,160 240,150 242,162 Z" fill="#0d9488" />
+              <path d="M 315,222 L 335,215 L 325,230 Z" fill="#f43f5e" />
+              
+              <!-- Water Splashes (Circles) -->
+              <circle cx="90" cy="270" r="4" fill="#67e8f9" />
+              <circle cx="105" cy="265" r="2.5" fill="#67e8f9" />
+              <circle cx="330" cy="250" r="3.5" fill="#67e8f9" />
+              <circle cx="342" cy="262" r="5" fill="#67e8f9" />
+              
+              <!-- Radiant Sun in background -->
+              <circle cx="280" cy="100" r="40" fill="#f43f5e" opacity="0.1" />
+              <circle cx="280" cy="100" r="20" fill="#f43f5e" opacity="0.3" />
+
+              <defs>
+                <linearGradient id="dolphin-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#0d9488"/>
+                  <stop offset="60%" stop-color="#22d3ee"/>
+                  <stop offset="100%" stop-color="#f43f5e"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- SLIDE 10: Travel Tapestry Summary & Guide -->
+    <section class="slide" id="slide-10" aria-label="Travel Tapestry: Compare">
+      <div class="slide-header">
+        <span class="state-badge dual">Journey Comparison</span>
+        <h2 class="slide-title">Planning Your Cultural Journey</h2>
+        <p class="slide-subtitle">Compare the travel experiences of Punjab and Odisha to create your ultimate multi-state itinerary.</p>
+      </div>
+
+      <div class="content-grid-2">
+        <div class="card-glass animate-item del-1" style="padding: 1.25rem;">
+          <table class="compare-table" role="presentation">
+            <thead>
+              <tr>
+                <th scope="col">Feature</th>
+                <th scope="col" style="color: var(--punjab-gold);">Punjab</th>
+                <th scope="col" style="color: var(--odisha-teal);">Odisha</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="col-head">Core Energy</td>
+                <td>Festive & High-Octane</td>
+                <td>Calm, Spiritual & Artistic</td>
+              </tr>
+              <tr>
+                <td class="col-head">Primary Hubs</td>
+                <td>Amritsar, Chandigarh</td>
+                <td>Puri, Bhubaneswar, Konark</td>
+              </tr>
+              <tr>
+                <td class="col-head">Landscape</td>
+                <td>Lush Wheat & Mustard Fields</td>
+                <td>Golden Sand Beaches & Lagoons</td>
+              </tr>
+              <tr>
+                <td class="col-head">Top Dish</td>
+                <td>Sarson ka Saag & Butter Chicken</td>
+                <td>Dalma & Chhena Poda (Sweet)</td>
+              </tr>
+              <tr>
+                <td class="col-head">Best Season</td>
+                <td>October to March</td>
+                <td>November to February</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="card-glass animate-item del-3" style="display: flex; flex-direction: column; justify-content: space-between;">
+          <div>
+            <h3 style="font-family: var(--font-title); font-size: 1.4rem; color: #fff; margin-bottom: 0.75rem;">Connectivity & Transit</h3>
+            <p style="font-size: 0.95rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 1rem;">
+              Fly directly from Sri Guru Ram Das Ji Airport (Amritsar) to Biju Patnaik Airport (Bhubaneswar) in under 3.5 hours to seamlessly experience both unique cultures.
+            </p>
+            <div style="border-top: 1px solid rgba(255, 255, 255, 0.05); padding-top: 1rem;">
+              <span style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-muted); display: block; margin-bottom: 0.25rem;">Travel Advisory</span>
+              <p style="font-size: 0.85rem; color: var(--text-secondary);">
+                Plan Punjab around Baisakhi (April) or winters. Plan Odisha in December to attend the renowned Konark Dance Festival.
+              </p>
+            </div>
+          </div>
+          
+          <button class="cover-btn" style="padding: 0.8rem 1.5rem; font-size: 0.85rem; width: 100%; border-radius: 12px; margin-top: 1rem;" aria-label="Begin Journey Planning" onclick="alert('Thank you! Your customized itinerary planner is initiating.')">
+            Begin Journey Planning
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== HUD CONTROLS ==================== -->
+
+    <!-- Navigation Arrows -->
+    <div class="nav-arrows" role="group" aria-label="Slide navigation controls">
+      <button class="nav-arrow" id="prev-btn" aria-label="Previous Slide" title="Previous Slide">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="19" y1="12" x2="5" y2="12"></line>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+      </button>
+      <button class="nav-arrow" id="next-btn" aria-label="Next Slide" title="Next Slide">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="5" y1="12" x2="19" y2="12"></line>
+          <polyline points="12 5 19 12 12 19"></polyline>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Right Side HUD Metrics -->
+    <div class="presentation-hud">
+      <div class="slide-indicator" id="slide-num" aria-live="polite">01 <span>/ 10</span></div>
+      <button class="hud-btn" id="fullscreen-btn" aria-label="Toggle Fullscreen" title="Toggle Fullscreen">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3M10 21V10H21"></path>
+        </svg>
+        Fullscreen
+      </button>
+    </div>
+
+  </div>
+
+  <!-- ==================== TRAVEL CATALOGUE SECTION ==================== -->
+  <main id="catalogue-container" aria-label="India Travel Catalogue">
+    <div class="catalogue-header">
+      <div class="catalogue-title-section">
+        <span class="state-badge dual">Travel Catalogue</span>
+        <h1 class="slide-title" style="margin-top: 0.25rem;">Explore the Wonder of India</h1>
+        <p class="slide-subtitle" style="max-width: 600px;">Search and filter through the complete database of all 28 states and 8 union territories.</p>
+      </div>
+      
+      <!-- Zones Selection -->
+      <nav class="zones-nav" aria-label="Regional Zones">
+        <button class="zone-tab active" data-zone="all">All Regions</button>
+        <button class="zone-tab" data-zone="north">North</button>
+        <button class="zone-tab" data-zone="south">South</button>
+        <button class="zone-tab" data-zone="east">East</button>
+        <button class="zone-tab" data-zone="west">West</button>
+        <button class="zone-tab" data-zone="central">Central</button>
+        <button class="zone-tab" data-zone="northeast">North-East</button>
+        <button class="zone-tab" data-zone="ut">Union Terr.</button>
+      </nav>
+    </div>
+
+    <!-- Search & Tag Filter controls -->
+    <div class="search-filter-wrapper">
+      <div class="search-box-container">
+        <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="text" class="search-input" id="catalogue-search" placeholder="Search any state, capital, or destination..." aria-label="Search destinations">
+      </div>
+      
+      <div class="filter-tags-group" role="group" aria-label="Filter by Interest">
+        <button class="filter-tag active" data-category="all">All Interests</button>
+        <button class="filter-tag" data-category="heritage">Heritage & Monuments</button>
+        <button class="filter-tag" data-category="nature">Nature & Hill Stations</button>
+        <button class="filter-tag" data-category="beaches">Beaches & Coasts</button>
+        <button class="filter-tag" data-category="spiritual">Spiritual & Temples</button>
+        <button class="filter-tag" data-category="adventure">Wildlife & Adventure</button>
+      </div>
+    </div>
+
+    <!-- States Grid -->
+    <div class="states-grid" id="states-grid">
+      <!-- Generated dynamically in JS -->
+    </div>
+  </main>
+
+  <!-- State Details Modal Overlay -->
+  <div class="modal-overlay" id="state-details-modal" aria-hidden="true" role="dialog">
+    <div class="modal-content">
+      <button class="modal-close" id="modal-close" aria-label="Close details">&times;</button>
+      <div id="modal-detail-body">
+        <!-- Rendered dynamically in JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== AI TRIP PLANNER SECTION ==================== -->
+  <main id="planner-container" aria-label="AI Trip Planner">
+    <div class="planner-grid">
+      <!-- Options Column (Left) -->
+      <section class="card-glass planner-inputs-card">
+        <div style="margin-bottom: 0.5rem;">
+          <span class="state-badge dual">AI Travel Assistant</span>
+          <h2 style="font-family: var(--font-title); font-size: 1.8rem; color: #fff; margin-top: 0.25rem;">Trip Planner</h2>
+        </div>
+
+        <form id="planner-form" onsubmit="event.preventDefault();">
+          <!-- Destination Field -->
+          <div class="form-group">
+            <label for="planner-destination">Where do you want to go?</label>
+            <input type="text" id="planner-destination" class="form-input" placeholder="e.g. Punjab, Kerala, Ladakh..." required list="destination-list">
+            <datalist id="destination-list">
+              <!-- Dynamically populated with all states/UTs -->
+            </datalist>
+          </div>
+
+          <!-- Duration (Slider) -->
+          <div class="form-group">
+            <label for="planner-duration">Trip Duration</label>
+            <div class="range-slider-wrapper">
+              <input type="range" id="planner-duration" class="range-slider" min="1" max="14" value="5">
+              <span class="range-val" id="duration-val">5 Days</span>
+            </div>
+          </div>
+
+          <!-- Group Type -->
+          <div class="form-group">
+            <label>Travel Group</label>
+            <div class="pill-grid" id="group-type-group">
+              <button type="button" class="pill-btn active" data-value="Solo">Solo Traveler</button>
+              <button type="button" class="pill-btn" data-value="Couple">Couple</button>
+              <button type="button" class="pill-btn" data-value="Family">Family Trip</button>
+              <button type="button" class="pill-btn" data-value="Friends">With Friends</button>
+            </div>
+          </div>
+
+          <!-- Budget -->
+          <div class="form-group">
+            <label>Budget Level</label>
+            <div class="pill-grid" id="budget-group">
+              <button type="button" class="pill-btn active" data-value="Budget">Budget</button>
+              <button type="button" class="pill-btn" data-value="Mid-range">Mid-range</button>
+              <button type="button" class="pill-btn" data-value="Luxury">Luxury</button>
+            </div>
+          </div>
+
+          <!-- Travel Pace -->
+          <div class="form-group">
+            <label>Travel Pace</label>
+            <div class="pill-grid" id="pace-group">
+              <button type="button" class="pill-btn" data-value="Relaxed">Relaxed</button>
+              <button type="button" class="pill-btn active" data-value="Moderate">Moderate</button>
+              <button type="button" class="pill-btn" data-value="Fast-paced">Fast-paced</button>
+            </div>
+          </div>
+
+          <!-- Key Interests -->
+          <div class="form-group">
+            <label>Primary Interest</label>
+            <select id="planner-interest" class="form-select">
+              <option value="heritage">Heritage, History & Architecture</option>
+              <option value="nature">Scenic Nature & Mountains</option>
+              <option value="beaches">Beaches & Coastal Relaxing</option>
+              <option value="spiritual">Spiritual Temples & Pilgrimages</option>
+              <option value="adventure">Wildlife Safaris & Adventure</option>
+              <option value="food">Culinary Journey & Food Tasting</option>
+            </select>
+          </div>
+
+          <button type="submit" class="planner-generate-btn" id="generate-btn">Generate AI Itinerary</button>
+        </form>
+      </section>
+
+      <!-- Output Column (Right) -->
+      <section class="card-glass planner-results-card" id="planner-results-pane">
+        <!-- Empty State -->
+        <div class="planner-empty-state" id="planner-empty-state">
+          <div class="planner-empty-icon">🤖</div>
+          <h3 style="font-family: var(--font-title); font-size: 1.6rem; color: #fff;">Let's Plan Your Indian Odyssey</h3>
+          <p style="color: var(--text-secondary); max-width: 450px; font-size: 0.95rem;">Select your preferences on the left and let the AI agent compile a curated day-by-day custom itinerary for you.</p>
+        </div>
+
+        <!-- Chat bubble animation and Itinerary Container -->
+        <div id="planner-output-content" style="display: none;">
+          <!-- Custom action buttons -->
+          <div class="itinerary-actions">
+            <button class="btn-outline-hud" id="btn-print-itinerary">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 6 2 18 2 18 9"></polyline>
+                <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+                <rect x="6" y="14" width="12" height="8"></rect>
+              </svg> Print Itinerary
+            </button>
+            <button class="btn-outline-hud" id="btn-share-itinerary">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"></path>
+                <polyline points="16 6 12 2 8 6"></polyline>
+                <line x1="12" y1="2" x2="12" y2="15"></line>
+              </svg> Share Trip
+            </button>
+          </div>
+          
+          <div id="itinerary-rendered-target">
+            <!-- Programmatically rendered -->
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- JavaScript Controller -->
+  <script src="script.js"></script>
+</body>
+</html>
